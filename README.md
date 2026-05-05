@@ -1,5 +1,5 @@
 <div align="center">
-
+    
 <!-- Animated header banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aman%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Developer%20%7C%20B.Tech%20CS&descAlignY=60&descSize=20&descColor=a78bfa" width="100%"/>
 
